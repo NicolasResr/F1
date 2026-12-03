@@ -1,17 +1,5 @@
 # Exercício — F1 Manager 🏎️
 
-## Orientações gerais
-
-1. Utilize tipos wrapper para atributos, parâmetros e retornos numéricos e booleanos.
-2. Respeite os nomes, tipos e ordem dos argumentos definidos no enunciado.
-3. Utilize encapsulamento, atributos privados, getters e setters.
-4. Disponibilize um construtor vazio para os testes unitários, além dos construtores especificados.
-5. Utilize Java, Maven, JUnit 5, JDBC e MySQL.
-6. Não utilize Spring, Hibernate, JPA ou camada Service.
-7. Mantenha as regras de negócio nas classes de domínio e as operações SQL nos DAOs.
-8. Inicialize listas vazias e contadores com zero. Não permita contadores negativos.
-9. Os identificadores são gerados pelo banco; objetos ainda não persistidos podem ter id nulo.
-
 ## Contextualização
 
 Implemente um sistema de gerenciamento de pilotos, escuderias e resultados de corridas de Fórmula 1. O sistema deve calcular pontuações, bonificações, salários e custos das equipes, além de persistir os dados no MySQL.
